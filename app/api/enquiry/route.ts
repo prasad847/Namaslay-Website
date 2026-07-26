@@ -7,9 +7,17 @@ export async function POST(req: Request) {
 
     if (!name || !phone) {
       return NextResponse.json(
-        { error: "Missing required fields" },
+        { success: false, error: "Missing required fields" },
         { status: 400 }
       );
+    }
+
+    if (
+      !process.env.GOOGLE_CLIENT_EMAIL ||
+      !process.env.GOOGLE_PRIVATE_KEY ||
+      !process.env.GOOGLE_SHEET_ID
+    ) {
+      throw new Error("Missing Google environment variables");
     }
 
     const auth = new google.auth.JWT({
@@ -43,11 +51,12 @@ export async function POST(req: Request) {
       success: true,
     });
   } catch (error) {
-    console.error(error);
+    console.error("API Error:", error);
 
     return NextResponse.json(
       {
         success: false,
+        error: error instanceof Error ? error.message : String(error),
       },
       {
         status: 500,
