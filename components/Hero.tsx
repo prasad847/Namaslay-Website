@@ -38,12 +38,6 @@ export default function Hero() {
               Elevate Your Life.
             </span>
           </h1>
-
-          <p className="mt-6 max-w-lg text-lg leading-8 text-zinc-300">
-            Science-backed coaching designed to transform your
-            physique, improve your health and help you build
-            sustainable habits that last a lifetime.
-          </p>
         </div>
       </div>
     </section>
