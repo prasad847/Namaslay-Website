@@ -5,7 +5,7 @@ import { FaWhatsapp } from "react-icons/fa";
 export default function FloatingWhatsapp() {
   return (
     <a
-      href="https://wa.me/918976543440?text=Hi%20I%20want%20to%20know%20more%20about%20your%20fitness%20program."
+      href="https://wa.me/917020443962?text=Hi%20I%20want%20to%20know%20more%20about%20your%20fitness%20program."
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"

@@ -18,7 +18,7 @@ type Social = {
 const SOCIALS: Social[] = [
   {
     name: "Instagram",
-    href: "https://www.instagram.com/bhushan_namaslay?igsh=MTY0aHF6NG94d2M3dg==",
+    href: "https://www.instagram.com/namaslay_transforms?igsh=bXl0Z2tpbHRkNTR1",
     icon: FaInstagram,
     color: "#E4405F",
   },
@@ -36,7 +36,7 @@ const SOCIALS: Social[] = [
   },
   {
     name: "WhatsApp",
-    href: "https://wa.me/8976543440",
+    href: "https://wa.me/917020443962",
     icon: FaWhatsapp,
     color: "#25D366",
   },

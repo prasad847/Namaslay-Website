@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { MessageCircle } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -45,32 +44,6 @@ export default function Hero() {
             physique, improve your health and help you build
             sustainable habits that last a lifetime.
           </p>
-
-          <a
-            href="https://wa.me/918976543440"
-            target="_blank"
-            rel="noreferrer"
-            className="
-              mt-8
-              inline-flex
-              items-center
-              gap-3
-              rounded-full
-              bg-[#25D366]
-              px-7
-              py-3.5
-              text-lg
-              font-semibold
-              text-white
-              transition-all
-              duration-300
-              hover:-translate-y-1
-              hover:shadow-xl
-            "
-          >
-            <MessageCircle size={20} />
-            Chat on WhatsApp
-          </a>
         </div>
       </div>
     </section>
