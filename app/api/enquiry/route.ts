@@ -20,9 +20,22 @@ export async function POST(req: Request) {
       throw new Error("Missing Google environment variables");
     }
 
+    const rawKey = process.env.GOOGLE_PRIVATE_KEY;
+
+    // ===== DEBUG LOGS =====
+    console.log("Email exists:", !!process.env.GOOGLE_CLIENT_EMAIL);
+    console.log("Sheet ID exists:", !!process.env.GOOGLE_SHEET_ID);
+    console.log("Key exists:", !!rawKey);
+    console.log("Key length:", rawKey?.length);
+    console.log("Raw first 40:", JSON.stringify(rawKey?.substring(0, 40)));
+    console.log("Raw last 40:", JSON.stringify(rawKey?.substring(rawKey.length - 40)));
+    console.log("Contains \\n:", rawKey?.includes("\\n"));
+    console.log("Contains real newline:", rawKey?.includes("\n"));
+    // ======================
+
     const auth = new google.auth.JWT({
       email: process.env.GOOGLE_CLIENT_EMAIL,
-      key: process.env.GOOGLE_PRIVATE_KEY?.replace(/\\n/g, "\n"),
+      key: rawKey?.replace(/\\n/g, "\n"),
       scopes: ["https://www.googleapis.com/auth/spreadsheets"],
     });
 
